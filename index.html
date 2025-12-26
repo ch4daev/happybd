@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днем Рождения!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <h1>С Днем Рождения!</h1>
+            
+            <div class="encrypted-message-section">
+                <h2>Секретное послание:</h2>
+                <div class="input-container">
+                    <input type="password" id="keyTextInput" class="password-input" placeholder="Введите ключ :">
+                </div>
+                <div class="button-container">
+                    <button id="decryptButton">Расшифровать</button>
+                </div>
+                <p id="decryptedMessage" class="hidden"></p>
+                <p id="errorMessage" class="error-message"></p>
+            </div>
+            
+            <p class="signature"><3</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+

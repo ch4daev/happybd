@@ -1,0 +1,161 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'serif'; /* Готический шрифт */
+    background-color: #1a1a1a; /* Темный фон */
+    color: #f0f0f0; /* Светлый текст */
+    /* Фон с черными сердечками */
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNzUiIGhlaWdodD0iNzUiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0xMiAyMS4zNUEuOTguOTggMCAwIDEgMTEuMjQgMjEuMEw1LjI0IDE2LjU2QzEuOTMgMTMuMjQuMiAxMC43LjIgOC4zNUMuMiA0LjkxIDQuMDggMiAzLjggMi4wNUM2LjMgMi4wNSA4LjMgMy44OCAxMCA1LjU1QzExLjcgMy44OCAxMy43IDIuMDUgMTYuMiAyLjA1QzE5LjkxIDIuMDUgMjAuODggNC44MSAyMC44OCAxMC44NEMyMC44OCAxMS41OCAxOS43NSAxMy4xIDE2LjI0IDE2LjU2TDEyIDIxLjM1WiIgZmlsbD0iIzMzMyIvPgo8L3N2Zz4=');
+    background-size: 75px 75px; /* Размер сердечек */
+    background-repeat: repeat;
+}
+
+.card-container {
+    perspective: 1000px; /* Для 3D эффекта при наведении */
+}
+
+.card {
+    background-color: rgba(30, 30, 30, 0.9); /* Полупрозрачный темный фон для карточки */
+    border-radius: 10px;
+    border: 1px solid #444; /* Темная рамка */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Более темная тень */
+    padding: 40px;
+    text-align: center;
+    max-width: 600px;
+    margin: 20px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s;
+}
+
+.card:hover {
+    /*transform: rotateY(5deg) rotateX(2deg) scale(1.01);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);*/
+}
+
+h1 {
+    color: #e0b0ff; /* Фиолетовый оттенок */
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    font-family: 'Georgia', serif; /* Готический шрифт для заголовка */
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.encrypted-message-section {
+    margin-top: 30px;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+}
+
+.encrypted-message-section h2 {
+    color: #e0b0ff;
+    margin-bottom: 15px;
+    font-family: 'Georgia', serif;
+}
+
+#passwordInput {
+    padding: 10px;
+    border: 1px solid #666;
+    background-color: #333;
+    color: #f0f0f0;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: 200px;
+}
+
+#decryptButton {
+    background-color: #8a2be2; /* Фиолетовая кнопка */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+#decryptButton:hover {
+    background-color: #6a0dad;
+}
+
+#decryptedMessage {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #98fb98; /* Светло-зеленый для успеха */
+    font-size: 1.3em;
+}
+
+.error-message {
+    color: #ff6347; /* Томатно-красный для ошибки */
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+.signature {
+    margin-top: 30px;
+    font-style: italic;
+    color: #bbb;
+}
+
+.password-input {
+    background-color: #333; /* Dark background similar to other inputs */
+    color: #f0f0f0;
+    padding: 10px 20px; /* Same padding as button */
+    border: 1px solid #8a2be2; /* Border color similar to button's background */
+    border-radius: 5px; /* Same border-radius as button */
+    font-size: 16px; /* Same font-size as button */
+    width: 100%; /* Full width */
+    box-sizing: border-box; /* Ensures padding doesn't increase total width */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.password-input:focus {
+    outline: none;
+    border-color: #6a0dad; /* Darker purple on focus */
+    box-shadow: 0 0 5px rgba(138, 43, 226, 0.5); /* Purple shadow on focus */
+}
+
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .card {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    #passwordInput {
+        width: 150px;
+        margin-bottom: 10px;
+    }
+
+    #decryptButton {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .encrypted-message-section {
+        padding-top: 15px;
+    }
+}
